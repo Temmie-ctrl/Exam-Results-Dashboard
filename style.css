@@ -1,0 +1,252 @@
+/* Importing Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* Your Design System Variables */
+:root{
+    /*DESIGN SYSTEM VARIABLES*/
+    /* Color Palette */
+    --bgColor: #f0f2f5;
+    --primaryColor: #762802;
+    --onPrimaryColor: #ffffff;
+    --darkPrimaryColor: #010e15;
+    --secondaryColor: #7b2a84;
+    --onSecondaryColor: #e9e9e9;
+    --darkSecondaryColor: #140016;
+    --bodyTextColor: #575757;
+    --headingTextColor: #111111;
+    --primaryButtonColor: #7B2A84;
+    --onPrimaryButtonColor: #ededed;
+    --secondaryButtonColor: #33842A;
+    --onSecondaryButtonColor: #e0e0e0;
+    --borderColor: #8e8e8e;
+    --neutralColor: #ffffff;
+    --darkNeutralColor: #000000;
+    --surfaceColor: #f6f0ed;
+
+    /* Typography */
+    --textColor: #1e1e1e;
+    --fontFamily: "Merriweather", serif;
+    --secondaryFontFamily: "Open Sans", sans-serif;
+    --fontSize-small: .875rem;
+    --fontSize-medium: 1rem;
+    --fontSize-large: 1.25rem;
+    --fontSize-xl: 1.5rem;
+    --fontSize-xxl: 2rem;
+    --fontSize-xxl: 4rem;
+    --fontSize-heading-small: 1.25rem;
+    --fontSize-heading-medium: 1.5rem;
+    --fontSize-heading-large: 2.125rem;
+    --fontSize-heading-xlarge:3rem;
+    --fontSize-xheading: 5rem;
+    --fontSize-xxheading: 6rem;
+    --lineHeight-medium: 1.5rem;
+    --lineHeight-big: 2rem;
+    --lineHeight-large: 2.5rem;
+    --lineHeight-xlarge: 2.75rem;
+    --lineHeight-xxlarge: 3rem;
+    --letterSpacing-small: -1px;
+    --letterSpacing-medium: -0.85px;
+    --letterSpacing-normal: -0.5px;
+    --letterSpacing-large: -0.25px;
+    --letterSpacing-xl: 0px;
+    --fontweight-thin: 100;
+    --fontWeight-extraLight: 200;
+    --fontWeight-light: 300;
+    --fontWeight-regular: 400;
+    --fontWeight-medium: 500;
+    --fontWeight-semiBold: 600;
+    --fontWeight-bold: 700;
+    --fontWeight-extraBold: 800;
+    --fontWeight-black: 900;
+
+    /* Spacing */
+    --space1: 0.25rem;
+    --space2: 0.5rem;
+    --space3: 1rem;
+    --space4: 1.5rem;
+    --space5: 2rem;
+    --space6: 4rem;
+    --space7: 6rem;
+    --space8: 8rem;
+    --space9: 10rem;
+    --space10: 12rem;
+    --space11: 14rem;
+    --space12: 16rem;
+    --space13: 18rem;
+    --space14: 20rem;
+    --space15: 24rem;
+    --space16: 30rem;
+    --space17: 36rem;
+    --space18: 28rem;
+
+    /* Radius */
+    --borderRadius-small: 0.25rem;
+    --borderRadius-medium: 0.5rem;
+    --borderRadius-large: 1rem;
+    --borderRadius-full: 9999px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--secondaryFontFamily);
+    background-color: var(--bgColor);
+    color: var(--bodyTextColor);
+}
+
+.dashboard {
+    width: 70%;
+    background-color: var(--neutralColor);
+    padding: var(--space8);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: var(--borderRadius-large);
+}
+
+.header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space1);
+    padding-bottom: var(--space3);
+    border-bottom: 2px solid var(--borderColor);
+}
+
+.header h1 {
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-xlarge);
+    color: var(--primaryColor);
+}
+
+.student-name, .performance-summary-details{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: var(--space3);
+}
+
+.student-name h2, .performance-summary-details h1{
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-heading-medium);
+    color: var(--headingTextColor);
+}
+
+.results-table{
+    width: 100%;
+    height: auto;
+    padding-top: var(--space4);
+    padding-bottom: var(--space3);
+    border-bottom: 2px solid var(--borderColor);
+}
+
+.performance-summary h2 {
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-heading-medium);
+    color: var(--headingTextColor);
+}
+
+.table {
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+}
+
+.cell-title {
+    flex: 1;
+    padding: var(--space3);
+    border: 1px solid var(--borderColor);
+    text-align: center;
+    font-family: var(--fontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-medium);
+}
+
+.cell {
+    flex: 1;
+    padding: var(--space3);
+    border: 1px solid var(--borderColor);
+    text-align: center;
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+}
+
+.header-row {
+    background-color: var(--secondaryColor);
+    color: var(--onSecondaryColor);
+    font-weight: var(--fontWeight-bold);
+}
+
+.header p, .summary p {
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    white-space: nowrap;
+}
+
+.summary{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    padding-top: var(--space4);
+}
+
+.performance-summary{
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: var(--space2);
+}
+
+.performance-summary h2{
+
+}
+
+.cta-buttons{ 
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    row-gap: var(--space3);
+}
+
+.cta-buttons button{
+    width: var(--space14);
+    height: var(--space6);
+    background-color: var(--neutralColor);
+    border: solid 1px var(--borderColor);
+    border-radius: var(--borderRadius-large);
+    font-family: var(--secondaryFontFamily);
+    font-size: var(--fontSize-xl);
+    font-weight: var(--fontWeight-extraLight);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
